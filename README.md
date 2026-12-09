@@ -2,13 +2,27 @@
 
 为 Oppa macOS 客户端增加节点延迟数值和手动刷新排序功能。基于版本 `3.261028.936`，这是非官方界面修改版。
 
-## 下载
+## OppaMenu 菜单栏助手
+
+适配 Oppa macOS `3.261208.1630`。从菜单栏圆环打开真实订阅的节点列表，按延迟排序、按地区显示旗帜，支持分组和直接选点。点「断开连接」可调用 Oppa 的断开操作。窗口可见时约每 30 秒更新延迟。绿点表示系统报告隧道已连接且网络可用。
+
+先启动安装在 `/Applications/Oppa.app` 的原版 Oppa 并加载订阅，再在安装了 Xcode 的 Mac 上从仓库根目录运行：
+
+```sh
+cd OppaMenu
+./build.sh
+open OppaMenu.app
+```
+
+节点选择、刷新和断开操作需要授予 OppaMenu 辅助功能权限。构建脚本使用本地临时签名，重新编译后可能需要重新授权。节点测速依赖该版本 Oppa 的本机服务。断开按钮尚未做真实断线验收。
+
+## 旧版 latency.3 下载
 
 前往 [Releases](https://github.com/hxd3c0504/oppa-latency/releases/latest) 下载 `Oppa-3.261028.936-latency.3-arm64.dmg`。
 
 仅适用于 **Apple 芯片 Mac（arm64），macOS 13 或以上**。不适用于 Intel Mac 或 Windows。
 
-当前版本：**latency.3（实时流量图与应用排行）**。
+旧版安装包：**latency.3（实时流量图与应用排行）**。
 
 ## 功能
 
